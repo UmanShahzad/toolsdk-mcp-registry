@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "VPNDetection",
+  "packageName": "vpndetection-mcp",
+  "description": "Check whether an IP address is a VPN, a proxy, a Tor node or a privacy relay, with its country and network.",
+  "url": "https://github.com/vpndetection-io/mcp",
+  "readme": "https://github.com/vpndetection-io/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "VPNDETECTION_API_KEY": {
+      "description": "API key from the VPNDetection console. A free key works.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
